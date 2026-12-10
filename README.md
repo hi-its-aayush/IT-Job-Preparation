@@ -1,28 +1,27 @@
-# IT Support - Interview Prep and Knowledge Base
+# IT Support — Interview Prep & Revision (`job-prep.aayush.com.au`)
 
-Author: Aayush Acharya | Role: Level 1/2 IT Support | Location: Sydney, NSW
+[![Live Site](https://img.shields.io/badge/Live_Site-job--prep.aayush.com.au-22C55E?style=for-the-badge)](https://job-prep.aayush.com.au)
+[![Part of](https://img.shields.io/badge/Ecosystem-AAYUSH__ACHARYA__OS-adc6ff?style=for-the-badge)](https://aayush.com.au)
 
----
-
-## Interactive Revision Guide
-
-A fully interactive, browser-based revision guide for IT Support L1/L2 interviews.
-
-Open it here: https://hi-its-aayush.github.io/IT-Job-Preparation/IT_Interview_Revision.html
-
-No download or install needed - works directly in any browser.
-
-What is inside:
-- Rapid Fire: Ports, IP ranges, AD shortcuts, Entra ID, Intune + JAMF quick-answers
-- Interview Q&A: 15 questions with ready-to-say answers, progress tracker to mark what you know
-- Troubleshooting Playbooks: internet, Outlook, printer, lockout, Teams, VPN, stolen laptop, trust relationship
-- Reference Tables: SLA matrix, AD tasks, JAMF, CMD cheat sheet, port numbers, OSI model
+Interactive, browser-based technical revision guide for L1/L2 IT Support, Systems Administration, and Modern Workplace interviews — covering Active Directory, DNS, DHCP, TCP/IP, M365, Intune, and Day-1 troubleshooting checklists.
 
 ---
 
-## Connect
-- Portfolio: https://aayushacharya.com.au
-- LinkedIn: https://linkedin.com/in/aayushacharya
-- Email: aayush@aayush.com.au
+## Repository Structure
 
-Last Updated: April 2026
+```text
+IT-Job-Preparation/
+├── index.html          # Interactive revision modules & checklists
+├── css/
+│   └── style.css       # AAYUSH_ACHARYA_OS dark terminal theme
+├── js/
+│   └── os-shell.js     # Shared OS topbar & Cmd+K command palette
+├── favicon.png         # 64×64 browser tab icon
+└── CNAME               # Custom domain → job-prep.aayush.com.au
+```
+
+---
+
+## Contact
+
+**aayush.acharya@outlook.com.au** · [aayush.com.au](https://aayush.com.au)
